@@ -1,0 +1,28 @@
+# Alias definitions.
+
+alias ll='ls -l'
+alias la='ls -A'
+alias l='ls -CF'
+alias l='ls -lv'
+alias ll='ls -lA'
+alias la='ls -a'
+alias rm='rm -i'
+alias df='df -h'
+alias du='du -h'
+alias lsa='ls -a'
+alias lsl='ls -l'
+
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+alias .....='cd ../../../..'
+alias .......='cd ../../../../..'
+alias ........='cd ../../../../../..'
+alias .........='cd ../../../../../../..'
+
+alias cls='clear'
+alias ur='chmod u+x'
+alias tree='find . -print | sed -e "s;[^/]*/;|____;g;s;____|; |;g"'
+alias rbash='source ~/.di_shrc_priv'
+alias os_version='cat /etc/os-release'
+alias ebash='vim ~/.di_shrc_priv'
